@@ -388,6 +388,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 
 *Observability, Monitoring, Metrics/Metrics collection and Alerting tools.*
 
+- [ElevenGuard](https://www.elevenguard.com/) - Monitors TLS certificate expiry and grades plus SPF, DKIM and DMARC records for your domains, with DMARC aggregate reports and alerts to Slack, PagerDuty and webhooks. `free` `paid`
 - [Steampipe](https://steampipe.io/) - The universal SQL interface for any cloud API, & cloud intelligence dashboards extensible w/ HCL+SQL. `oss`
 - [stackql](https://github.com/stackql/stackql) - Query and manage AWS, GCP, Azure and dozens of other cloud APIs with SQL. `oss`
 - [Sensu](https://sensu.io/) - Simple. Scalable. Multi-cloud monitoring. `oss` `paid`
