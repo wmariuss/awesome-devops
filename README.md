@@ -244,6 +244,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [cronstable](https://github.com/ptweezy/cronstable) - Job scheduler with retries, alerts, saved run history, workflows, and dashboards for single machines and clusters. `oss`
 - [Heym](https://heym.run/) - Runs agent workflows from webhooks or schedules, with approval steps and an execution history. `free` `paid` `self-hosted`
 - [RunWisp](https://runwisp.com/) - Cron scheduler and process supervisor in a single binary that keeps the exit code, duration and output of every run, with retries, failure alerts, a web UI and a TUI. `oss`
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Control plane for AI agents that runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster, deployed with Helm, and records every conversation, tool call, log and cost. `oss` `self-hosted`
 
 ## Productivity Tools
 
