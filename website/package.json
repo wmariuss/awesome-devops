@@ -11,15 +11,15 @@
     "fetch:icons": "node scripts/fetch-icons.mjs"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.1.2",
-    "@astrojs/preact": "^6.1.1",
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "^7.4.12",
-    "marked": "^18.1.2",
+    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/preact": "^6.1.6",
+    "@astrojs/sitemap": "^3.7.6",
+    "astro": "^7.4.13",
+    "marked": "^18.3.0",
     "preact": "^10.29.8"
   },
   "devDependencies": {
-    "@anthropic-ai/sdk": "^1.3.0",
+    "@anthropic-ai/sdk": "^1.14.0",
     "zod": "^4.6.7"
   }
 }
