@@ -263,6 +263,8 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) - Desktop app that runs AI coding agents in parallel Git worktrees and feeds failed CI checks and review comments back to them. `oss`
 
 
+- [Utility Matrix](https://utility-matrix.com/) - Free browser-based calculators and validators for DevOps engineering decisions, including incident cost, alert fatigue, cloud cost and Kubernetes capacity planning. `free`
+
 ## Terminal
 
 *Terminals, SSH clients and terminal UIs for working with servers and cloud resources.*
