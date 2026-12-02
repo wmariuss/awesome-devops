@@ -272,6 +272,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Telert](https://github.com/navig-me/telert) - Get alerts when terminal commands finish via Telegram, Slack, Audio, etc. `oss`
 - [Chaterm](https://chaterm.ai/) - Open-source AI terminal and SSH client for servers, databases and Kubernetes. `oss` `paid`
 - [k9s](https://k9scli.io/) - Terminal UI to interact with your Kubernetes clusters. `oss`
+- [Mobile SSH](https://mobile-ssh.github.io/) - SSH and SFTP client for Android and iOS with concurrent sessions, remote tmux and Zellij management, and port forwarding. `free`
 
 ## Continuous Integration & Delivery
 
