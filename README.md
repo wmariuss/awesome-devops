@@ -249,6 +249,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 
 *Tools and services which increase productivity, developer velocity and developer experience.*
 
+- [Utility Matrix](https://utility-matrix.com/tools/slo-burn-rate-calculator/) - Calculates SLO error-budget burn rate, request error rate and alert level from user-entered counts in the browser. `free`
 - [tenv](https://github.com/tofuutils/tenv) - streamline IaC version manager for OpenTofu, Terraform, Terragrunt and Atmos, written in Go. `oss`
 - [pyenv](https://github.com/pyenv/pyenv) - Simple Python version management. `oss`
 - [tfenv](https://github.com/tfutils/tfenv) - Terraform version manager. `oss`
