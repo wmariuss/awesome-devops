@@ -563,6 +563,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Lade](https://github.com/zifeo/lade) - Automatically load secrets from your preferred vault as environment variables. `oss`
 - [SigCLI](https://github.com/sigcli/sigcli) - Signs in once through a browser or OAuth2, then supplies fresh credentials to CLI tools and AI agents without exposing them. `oss`
 - [OpenBao](https://openbao.org/) - Community-driven, open-source fork of Vault for managing secrets, under the OpenSSF. `oss`
+- [Envshed](https://envshed.com/) - Hosted secrets manager for dev teams that delivers encrypted environment variables through a web app, CLI, REST API and Node.js SDK, and masks known secret values in the output when AI coding agents run commands. `free` `paid`
 - [External Secrets Operator](https://external-secrets.io/) - Kubernetes operator that syncs secrets from external secret managers into Kubernetes. `oss`
 - [Envilder](https://envilder.com) - One versioned map file shared by local dev, CI and runtime, resolving secrets from AWS SSM Parameter Store or Azure Key Vault. `oss`
 
