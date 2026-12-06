@@ -581,6 +581,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Gitleaks](https://github.com/gitleaks/gitleaks) - Detect and prevent hardcoded secrets in git repositories. `oss`
 - [Cordum](https://github.com/cordum-io/cordum) - Self-hosted control plane that applies policy checks, approval gates and audit trails to actions taken by AI agents. `free` `self-hosted`
 - [BunkerWeb](https://www.bunkerweb.io/) - Open-source web application firewall built on NGINX, for Docker, Kubernetes and Linux. `oss` `paid`
+- [OpenSSF Scorecard Supply Chain MCP](https://github.com/theluckystrike/openssf-scorecard-supply-chain-mcp) - Query live OpenSSF Scorecard security risk scores, supply chain checks, and remediation guidance over MCP. `oss`
 - [Greywall](https://github.com/GreyhavenHQ/greywall) - Deny-by-default sandbox that isolates the filesystem and network access of commands, CLI tools and AI coding agents on Linux and macOS. `oss`
 - [zanadir](https://github.com/MustacheCase/zanadir) - Reports which security and quality checks a repository's CI is missing, and which existing checks cannot fail the build. `oss`
 
