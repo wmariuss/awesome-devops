@@ -605,6 +605,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Docsify](https://github.com/docsifyjs/docsify/) - A magical documentation site generator. `oss`
 - [MkDocs](https://github.com/mkdocs/mkdocs/) - Project documentation with Markdown. `oss`
 - [OneCompiler](https://onecompiler.com/) - Allow users to write, run, and share code online in over 70 programming languages and databases. `free` `paid`
+- [OnlineCompiler.io](https://onlinecompiler.io/docs) - Runs code in 46 languages in the browser or through an API that checks programs against test cases. `free` `paid`
 
 ## VPN
 
