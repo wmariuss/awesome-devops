@@ -565,6 +565,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [OpenBao](https://openbao.org/) - Community-driven, open-source fork of Vault for managing secrets, under the OpenSSF. `oss`
 - [External Secrets Operator](https://external-secrets.io/) - Kubernetes operator that syncs secrets from external secret managers into Kubernetes. `oss`
 - [Envilder](https://envilder.com) - One versioned map file shared by local dev, CI and runtime, resolving secrets from AWS SSM Parameter Store or Azure Key Vault. `oss`
+- [Phase](https://phase.dev/) - Open-source secrets manager for AI agents and teams. `oss` `paid`
 
 ## Security
 
