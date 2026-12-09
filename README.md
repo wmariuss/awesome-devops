@@ -199,6 +199,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 *Tools for automation, orchestration, deployment, provisioning and configuration management.*
 
 - [Ansible](https://www.ansible.com/) - Simple IT automation platform that makes your applications and systems easier to deploy. `oss` `paid`
+- [cloud-egress-finops-guard](https://github.com/pjrpjr/cloud-egress-finops-guard) - Zero-dependency CLI & Infracost GitHub Action auditing AWS/GCP egress taxes and Cloudflare R2 2027 storage pricing with runnable Terraform HCL patches. `oss`
 - [Salt](https://saltproject.io/) - Automate the management and configuration of any infrastructure or application at scale. `oss`
 - [Puppet](https://puppet.com/) - Unparalleled infrastructure automation and delivery. `oss` `paid`
 - [Chef](https://www.chef.io/) - Automate infrastructure and applications. `oss` `paid`
