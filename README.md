@@ -171,7 +171,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Backstage](https://backstage.io/) - An open platform for building developer portals. `oss`
 - [Kratix](https://kratix.io/) - A framework used by platform teams to build the custom platforms tailored to their organisation. `oss` `paid`
 - [Qovery](https://www.qovery.com/) - Enterprise Kubernetes management platform for deploying applications on AWS, GCP, Azure, and Scaleway. Includes Terraform provider, CLI, API, and an [AI Agent Skill](https://github.com/Qovery/qovery-skills) for deploying from AI coding tools like Claude Code, Cursor, and OpenCode. `free` `paid`
-- [OpenChoreo](https://openchoreo.dev/) - A complete, modular, open-source developer platform. `oss`
+- [OpenRiti](https://openriti.dev/) (formerly OpenChoreo) - an internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes. `oss`
 
 ## Container Image Registry
 
