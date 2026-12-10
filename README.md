@@ -425,6 +425,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Pagerly](https://www.pagerly.io/) - On-call schedules, rotations and incident response in Slack. `paid`
 - [Nightingale](https://n9e.io/) - Self-hosted alerting for metrics, logs and databases, with a built-in AI agent. `oss`
 - [kwatch](https://kwatch.dev/) - Traces Kubernetes failures back to their root cause and sends one alert per incident to Slack, Discord, email and 50+ other channels. `free` `self-hosted`
+- [Monoscope](https://monoscopehq.com/) - OpenTelemetry-native logs, traces, metrics and API payload monitoring stored in your own S3 bucket, with an AI SRE that investigates errors. `oss` `paid`
 - Metrics/Metrics collection
   - [Prometheus](https://prometheus.io/) - Power your metrics and alerting with a leading open-source monitoring solution. `oss`
   - [Collectd](https://github.com/collectd/collectd) - The system statistics collection daemon. `oss`
