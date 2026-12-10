@@ -432,7 +432,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
   - [Grafana](https://grafana.com/) - Analytics & monitoring solution for every database. `oss` `paid`
   - [Graphite](https://graphite.readthedocs.io/en/latest/) - Store numeric time-series data and render graphs of this data on demand. `oss`
   - [Influxdata](https://www.influxdata.com/) - Time series database. `oss` `paid`
-  - [Netdata](https://www.netdata.cloud/) - Instantly diagnose slowdowns and anomalies in your infrastructure. `oss` `paid`
+  - [Netdata](https://www.netdata.cloud/) - Full-stack observability with automated root cause analysis, built on per-second metrics, logs and OpenTelemetry traces with ML anomaly detection on every metric. `oss` `paid`
   - [Freeboard](https://github.com/Freeboard/freeboard) - Real-time dashboard builder for IOT and other web mashups. `oss`
   - [Autometrics](https://autometrics.dev/) - An open-source micro framework for observability. `oss`
   - [Thanos](https://thanos.io/) - Highly available Prometheus setup with long-term storage. `oss`
