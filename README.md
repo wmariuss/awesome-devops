@@ -511,6 +511,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Insomnia](https://insomnia.rest/) - Collaborative API client for REST, GraphQL and gRPC. `oss` `paid`
 - [Bruno](https://www.usebruno.com/) - Open-source, Git-friendly API client that stores collections as files. `oss` `paid`
 - [Hoppscotch](https://hoppscotch.io/) - Open-source API development ecosystem for testing REST, GraphQL and WebSocket APIs. `oss` `paid`
+- [oleg-x402-tools](https://x402.fored.id) - Deterministic x402 payment-gated security and developer utility APIs and MCP tools for automated workflows. `free` `paid`
 
 ## Distributed Messaging
 
