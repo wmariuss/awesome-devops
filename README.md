@@ -401,6 +401,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Sentry](https://sentry.io/welcome/) - Error monitoring that helps all software teams discover, triage, and prioritize errors in real-time. `oss` `paid`
 - [Shinken](https://github.com/shinken-solutions/shinken) - Monitoring framework. `oss`
 - [Zabbix](https://www.zabbix.com/) - Mature and effortless monitoring solution for network monitoring and application monitoring. `oss` `paid`
+- [Zabbix MCP Server](https://github.com/initMAX/zabbix-mcp-server) - Self-hosted MCP server that gives AI assistants the complete Zabbix API: hosts, triggers, problems, graphs, capacity forecasts and PDF reports. `oss`
 - [Glances](https://github.com/nicolargo/glances) - Monitoring information through a curses or Web based interface. `oss`
 - [Healthchecks](https://github.com/healthchecks/healthchecks) - Cron monitoring tool. `oss` `paid`
 - [Bolo](http://bolo.niftylogic.com/) - Building distributed, scalable monitoring systems. `oss`
