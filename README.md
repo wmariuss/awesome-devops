@@ -583,6 +583,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [BunkerWeb](https://www.bunkerweb.io/) - Open-source web application firewall built on NGINX, for Docker, Kubernetes and Linux. `oss` `paid`
 - [Greywall](https://github.com/GreyhavenHQ/greywall) - Deny-by-default sandbox that isolates the filesystem and network access of commands, CLI tools and AI coding agents on Linux and macOS. `oss`
 - [zanadir](https://github.com/MustacheCase/zanadir) - Reports which security and quality checks a repository's CI is missing, and which existing checks cannot fail the build. `oss`
+- [Preloop](https://preloop.ai/) - Open-source AI agent control plane and software factory: every tool and model call allowed, denied or held for a human, budgeted and recorded, and agents run from tickets, webhooks and CI in hosted containers or on your own runners, landing work as pull requests. `oss` `paid`
 
 ## Identity & Access Management
 
