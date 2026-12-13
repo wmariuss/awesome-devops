@@ -583,6 +583,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [BunkerWeb](https://www.bunkerweb.io/) - Open-source web application firewall built on NGINX, for Docker, Kubernetes and Linux. `oss` `paid`
 - [Greywall](https://github.com/GreyhavenHQ/greywall) - Deny-by-default sandbox that isolates the filesystem and network access of commands, CLI tools and AI coding agents on Linux and macOS. `oss`
 - [zanadir](https://github.com/MustacheCase/zanadir) - Reports which security and quality checks a repository's CI is missing, and which existing checks cannot fail the build. `oss`
+- [BrowserBox](https://browserbox.io/go/gh-awesome-devops?to=evaluate) - Self-hosted remote browser isolation platform that runs untrusted pages and internal web apps on a remote host with policy controls for clipboard, file transfers, and navigation. `paid` `self-hosted`
 
 ## Identity & Access Management
 
