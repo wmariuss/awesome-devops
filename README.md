@@ -645,6 +645,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [DevOpsCon](https://devopscon.io/) `paid`
 - [AWS re:Invent](https://reinvent.awsevents.com/) - Las Vegas · December. `paid`
 - [All Day DevOps](https://www.alldaydevops.com/) - Online. `free`
+- [Conf42](https://www.conf42.com/) - Online · DevOps, SRE, DevSecOps, Platform Engineering and more. `free`
 - [DevOpsConnect](https://www.devopsconnect.com/) `paid`
 - [@Scale](https://atscaleconference.com/) - Meta. `free`
 - [devopsdays](https://devopsdays.org/) - Worldwide. `paid`
