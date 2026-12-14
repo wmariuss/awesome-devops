@@ -259,7 +259,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Beekeeper Studio](https://www.beekeeperstudio.io/) - Cross-platform database manager for PostgreSQL, MySQL, SQLite, SQL Server and other databases. `free` `paid`
 - [Dorothy](https://github.com/Charlie85270/Dorothy) - Desktop app that runs and coordinates several AI coding agents (Claude Code, Codex, Gemini) with a kanban board and automations. `oss`
 - [Super Productivity](https://super-productivity.com/) - Task manager and time tracker that pulls issues from Jira, GitHub, GitLab and Linear. `oss`
-- [Open Quality Hub](https://github.com/saadfikri/OpenQualityHub) - Self-hosted test management platform. Aggregates results from JUnit, Playwright, Cypress, TestNG and Maestro; tracks flaky tests; blocks releases on threshold violations. Single Docker image, AGPL-3.0. `oss`
+- [Open Quality Hub](https://github.com/saadfikri/OpenQualityHub) - Quality gate for CI test results. Aggregates JUnit, Playwright, Cypress, TestNG and Maestro reports; tracks flaky tests; blocks releases when pass rate falls below threshold. Single Docker image, AGPL-3.0. `oss`
 - [Laradock](https://github.com/laradock/laradock) - Ready-made Docker environment for PHP development, with web servers, databases and queues. `oss`
 - [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) - Desktop app that runs AI coding agents in parallel Git worktrees and feeds failed CI checks and review comments back to them. `oss`
 
