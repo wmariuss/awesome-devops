@@ -622,6 +622,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [WireGuard](https://www.wireguard.com/) - Fast, modern and secure VPN tunnel. `oss`
 - [rustunnel](https://github.com/joaoh82/rustunnel) - Self-hosted tunnel server for exposing local HTTP, HTTPS, TCP and UDP services, with TLS and Prometheus metrics. `oss` `paid`
 - [Tailscale](https://tailscale.com/) - Mesh VPN built on WireGuard that connects devices and servers without configuration. `free` `paid`
+- [NoctHost WireGuard config generator](https://nocthost.com/tools/wireguard-config-generator) - Generates WireGuard server and client configs with browser-generated keys and NAT rules for the server. `free`
 
 ## Resources
 
