@@ -193,6 +193,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Pulp](https://pulpproject.org/) - Platform for hosting, mirroring and distributing package repositories. `oss`
 - [Reposilite](https://reposilite.com/) - Lightweight repository manager for Maven artifacts. `oss`
 - [CloudRepo](https://www.cloudrepo.io/) - Fully managed Maven, npm, PyPI and Docker repositories. `paid`
+- [Depot Packages](https://depot.dev/products/packages) - Hosted registry for private packages and cached dependencies across npm, PyPI, Maven, NuGet, Cargo, Helm and other formats. `paid`
 
 ## Automation & Orchestration
 
