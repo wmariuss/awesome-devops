@@ -261,6 +261,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Super Productivity](https://super-productivity.com/) - Task manager and time tracker that pulls issues from Jira, GitHub, GitLab and Linear. `oss`
 - [Laradock](https://github.com/laradock/laradock) - Ready-made Docker environment for PHP development, with web servers, databases and queues. `oss`
 - [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) - Desktop app that runs AI coding agents in parallel Git worktrees and feeds failed CI checks and review comments back to them. `oss`
+- [Cloud Egress & VPS TCO Calculator](https://useaitools.me/tools/managed-cloud-vps-egress-cost-calculator/) - Free client-side FinOps calculator comparing Vercel Fast Data Transfer ($0.15/GB), AWS egress ($0.09/GB + NAT Gateway), and Heroku bills against Managed Cloud VPS setups in browser RAM. `free`
 
 
 ## Terminal
