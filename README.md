@@ -527,6 +527,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [RestMQ](http://restmq.com/) - Message queue which uses HTTP as transport. `oss`
 - [Dkron](https://github.com/distribworks/dkron) - Distributed, fault tolerant job scheduling system. `oss` `paid`
 - [KubeMQ](https://kubemq.io/) - Kubernetes-native messaging platform. `free` `paid` `self-hosted`
+- [Outpost](https://github.com/hookdeck/outpost) - Open-source outbound webhooks and event destinations infrastructure with retries, filtering, and multi-destination delivery. `oss`
 
 ## Programming Languages
 
