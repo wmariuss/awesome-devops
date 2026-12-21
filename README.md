@@ -544,6 +544,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Mattermost](https://mattermost.com/) - Messaging platform that enables secure team collaboration. `oss` `paid`
 - [Slack](https://slack.com/) - Team messaging platform widely used for ChatOps and incident response. `free` `paid`
 - [Zulip](https://zulipchat.com/) - Real-time chat with an email threading model. `oss` `paid`
+- [Alook](https://alook.ai/) - Open-source team and community chat platform where people collaborate alongside local AI agents in shared channels. `oss` `paid`
 - [Riot](https://about.riot.im/) - A universal secure chat app entirely under your control. `oss` `paid`
 - ChatOps:
   - [CloudBot](https://github.com/CloudBotIRC/CloudBot) - Simple, fast, expandable, open-source Python IRC Bot. `oss`
