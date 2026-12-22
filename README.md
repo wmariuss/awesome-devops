@@ -261,6 +261,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Super Productivity](https://super-productivity.com/) - Task manager and time tracker that pulls issues from Jira, GitHub, GitLab and Linear. `oss`
 - [Laradock](https://github.com/laradock/laradock) - Ready-made Docker environment for PHP development, with web servers, databases and queues. `oss`
 - [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) - Desktop app that runs AI coding agents in parallel Git worktrees and feeds failed CI checks and review comments back to them. `oss`
+- [DbSchema](https://dbschema.com/) - Desktop database design tool that draws ER diagrams from existing databases; paid editions keep the schema model in Git and generate migration SQL. `free` `paid`
 
 
 ## Terminal
