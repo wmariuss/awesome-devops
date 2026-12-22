@@ -318,6 +318,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
   - [RunMyJob](https://runmyjob.io/) - Cloud runners for GitHub Actions and GitLab CI with KVM-isolated VMs and load-based billing. `free` `paid`
   - [Buildstash](https://buildstash.com/) - Stores build binaries, distributes them to testers and publishes releases to app stores and distribution platforms. `free` `paid`
   - [TestMu AI](https://www.testmuai.com/) - Cloud for running automated web and mobile app tests on real browsers and devices from CI pipelines. `free` `paid`
+  - [Coreload](https://coreload.com/) - Managed bare-metal Linux x64 GitHub Actions runners on isolated Kata microVMs with NVMe BuildKit caching and per-second billing. `paid`
 
 ## Source Code Management
 
