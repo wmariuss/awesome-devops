@@ -77,6 +77,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [DigitalOcean](https://www.digitalocean.com/) - Helping developers easily build, test, manage, and scale applications of any size. `paid`
 - [Scaleway](https://www.scaleway.com/) - Single way to create, deploy and scale your infrastructure in the cloud. `paid`
 - [Vultr](https://www.vultr.com/) - Easily deploy cloud servers, bare metal, and storage worldwide. `paid`
+- [NoctHost](https://nocthost.com/) - European NVMe KVM cloud (AS218109) and unified hourly multi-cloud VPS/GPU platform with MCP server and REST API. `paid`
 - [IBM Cloud](https://www.ibm.com/cloud) - Tools, data & APIs to make AI real now. `free` `paid`
 - [Interserver](https://www.interserver.net/) - Cloud VPS, Linux VPS, Windows VPS, dedicated servers and web hosting services. `paid`
 - [Linode](https://linode.com/) - Accelerate innovation in the cloud, virtual computing must be more accessible, affordable, and simple. `paid`
