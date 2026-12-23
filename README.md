@@ -233,7 +233,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Deployment.io](https://deployment.io) - DevOps co-pilot for developers to automate deployments to AWS. `free` `paid`
 - [RapidForge.io](https://rapidforge.io/) - Create end points, forms and tasks using scripts. Automate your workflows. `oss`
 - [Terrateam](https://terrateam.io) - Open-source alternative to Terraform Cloud/Enterprise, GitOps-first with native GitHub integration and designed for scale, security, and reliability. `oss` `paid`
-- [Scalr](https://scalr.com/) - Drop-in Terraform Cloud alternative, usage-based pricing, unlimited concurrency. `free` `paid`
+- [Scalr](https://scalr.com) - Scalr is a drop-in upgrade to Terraform Cloud. `free` `paid`
 - [CloudRay](https://cloudray.io) - Centralised platform for managing servers, organizing Bash scripts, and automating infrastructure tasks across cloud and virtual machines. `free` `paid`
 - [Helm](https://helm.sh/) - The package manager for Kubernetes. `oss`
 - [Kustomize](https://kustomize.io/) - Template-free customization of Kubernetes configuration. `oss`
