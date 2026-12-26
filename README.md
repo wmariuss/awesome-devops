@@ -83,6 +83,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Kinsta](https://kinsta.com/application-hosting/) - Create and deploy web applications and databases in minutes. `free` `paid`
 - [Equinix](https://www.equinix.com/) - Global data center and colocation provider for enterprise network and cloud computing. `paid`
 - [Clever Cloud](https://clever.cloud/) - European Platform as a Service (PaaS) with managed databases and object storage. `paid`
+- [Uno](https://uno.place/) - Managed Firecracker microVM cloud computers, ephemeral agent sandboxes, static hosting, and serverless functions accessible via REST API and Remote MCP. `free` `paid`
 
 ## Open Source Cloud Platforms
 
