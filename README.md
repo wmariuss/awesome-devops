@@ -154,6 +154,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Canine](https://canine.sh/) - Deploy applications to Kubernetes as easily as deploying to Heroku. `oss` `paid`
 - [AZIN](https://azin.run/) - BYOC deployment platform. Deploy to your own GCP account with git-push, no Kubernetes config needed. GKE Autopilot under the hood. `paid`
 - [vCluster](https://vcluster.sh/) - A open source project that helps you create virtual clusters. `oss` `paid`
+- [Devbox](https://www.jetify.com/devbox) - Creates isolated, reproducible development environments that run anywhere, with no Docker containers or Nix language required. `oss
 - [devpod](https://devpod.sh/) - Open-source, codebases-like tool that creates reproducible developer environments, supporting numerous providers (Kubernetes, AWS, GCP, etc.). `oss`
 - [KubeStellar Console](https://console.kubestellar.io/) - Open source AI-powered multi-cluster Kubernetes dashboard with real-time observability, AI-guided operations, and 20+ CNCF integrations (Argo, Kyverno, Prometheus, Grafana, Istio, Flux, Falco, OPA/Gatekeeper). CNCF Sandbox project. `oss`
 - [Kind](https://kind.sigs.k8s.io/) - Run local Kubernetes clusters using Docker container nodes. `oss`
