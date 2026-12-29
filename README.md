@@ -661,6 +661,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 
 ### Online Platforms
 
+- [Built to Orchestrate](https://built-to-orchestrate.vercel.app/) - Interactive visual learning platform for Linux internals, networking, Docker and Kubernetes with 70 animated lessons, a browser `kubectl` terminal, Load Balancer Studio and 15 CKA/CKS/SRE incident labs. `oss`
 - [Cloud Native Playground](https://play.meshery.io) - The Meshery CNCF Playground is an awesome and free resource featuring a live Kubernetes cluster where any CNCF project can be configured and deployed. It is a fantastic interactive learning platform for exploring cloud native technologies. `free`
 
 ## Contributing
