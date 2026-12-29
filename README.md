@@ -162,7 +162,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Radar](https://radarhq.io/) - Kubernetes UI with live topology, event timeline, service traffic and Helm release history. `oss`
 - [Easypanel](https://easypanel.io/) - Self-hosted server control panel for deploying apps and databases from Git, Docker images and Compose. `free` `paid` `self-hosted`
 - [Temps](https://temps.sh/) - Self-hosted deployment platform in a single binary that deploys apps from Git, Dockerfiles or Compose and includes databases, analytics, error tracking, logs and uptime monitoring. `oss` `paid`
-- [Syself Autopilot](https://syself.com/) - Managed Kubernetes platform for running production clusters on Hetzner Cloud and bare-metal servers with automated upgrades, node recovery, and daily security patching. `paid`
+- [Syself Autopilot](https://syself.com/) - Managed Kubernetes platform for running production clusters on Hetzner Cloud and bare-metal servers with automated upgrades, node recovery, and daily CVE assessment. `paid`
 
 ## Internal Developer Platforms
 
