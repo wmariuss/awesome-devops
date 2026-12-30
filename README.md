@@ -25,6 +25,7 @@ Browse, search and filter the list at **[awesome-devops.xyz](https://awesome-dev
 Each entry ends with tags: `oss` open source, `free` free plan or free to use, `paid` paid plans or support, `self-hosted` can run on your own infrastructure without being open source.
 
 ## Contents
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: verifies OCI image artifacts by SHA-256 digest + size, content-addressed store, verified rootfs assembly. 0.8 MB static binary, no daemon (MIT).
 
 - [Cloud Platforms](#cloud-platforms)
 - [Open Source Cloud Platforms](#open-source-cloud-platforms)
