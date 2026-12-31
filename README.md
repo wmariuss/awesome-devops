@@ -319,6 +319,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
   - [Buildstash](https://buildstash.com/) - Stores build binaries, distributes them to testers and publishes releases to app stores and distribution platforms. `free` `paid`
   - [TestMu AI](https://www.testmuai.com/) - Cloud for running automated web and mobile app tests on real browsers and devices from CI pipelines. `free` `paid`
 
+- [BloodSugar](https://github.com/z99wE/BloodSugar) - Release automation for Blood programs (GitHub Action + reusable workflow): one tag cross-builds macOS/Linux/Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers. `oss`
 ## Source Code Management
 
 *Source Code management, Git-repository manager, Version Control.*
