@@ -271,6 +271,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [claws](https://github.com/clawscli/claws) - A terminal UI for managing AWS resources across multiple profiles and regions with vim-style navigation. `oss`
 - [Telert](https://github.com/navig-me/telert) - Get alerts when terminal commands finish via Telegram, Slack, Audio, etc. `oss`
 - [Chaterm](https://chaterm.ai/) - Open-source AI terminal and SSH client for servers, databases and Kubernetes. `oss` `paid`
+- [Faro](https://github.com/jhd3197/Faro) - Desktop client for SFTP, SSH, FTP and S3-compatible storage, with an SSH terminal and a CLI for scripting transfers. `oss`
 - [k9s](https://k9scli.io/) - Terminal UI to interact with your Kubernetes clusters. `oss`
 
 ## Continuous Integration & Delivery
