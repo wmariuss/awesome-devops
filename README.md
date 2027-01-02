@@ -261,6 +261,7 @@ Each entry ends with tags: `oss` open source, `free` free plan or free to use, `
 - [Super Productivity](https://super-productivity.com/) - Task manager and time tracker that pulls issues from Jira, GitHub, GitLab and Linear. `oss`
 - [Laradock](https://github.com/laradock/laradock) - Ready-made Docker environment for PHP development, with web servers, databases and queues. `oss`
 - [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) - Desktop app that runs AI coding agents in parallel Git worktrees and feeds failed CI checks and review comments back to them. `oss`
+- [CIDR Calculator](https://jhooq.com/tools/cidr-calculator/) - Browser calculator for IPv4 and IPv6 subnets that shows usable hosts with the addresses AWS, Azure and Google Cloud reserve, converts a range to CIDR blocks and checks, merges or splits blocks (equal or VLSM). `free`
 
 
 ## Terminal
